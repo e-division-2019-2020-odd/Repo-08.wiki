@@ -1,17 +1,22 @@
-|SI.NO|Questions such as | Answers|Ojective/Constraints/Functions|
+ ## NEED STATEMENT :A School is interested to showcase in its biology lab about how different animals, and insects walk. They have desire that there must be at least 6-8 different walking bots so that the children can learn about diversity in the way the bones are arranged for walking.
+## Additionally, the children must also be able to interact with the bots and control their movements. Due to space constraints in the lab, the bots must be as small as possible
+## Designers: P.Shri Aakash, Shreyas, Rohan, Lavanya
+## Clients :School Management 
+## Users:Teachers and Students   
+|SI.NO|Questions such as | Answers|Objective/Constraints/Functions|
 |----|----|----|----|
 |1|For what purpose the walking bot be used?|for learning and entertainment purpose|Function|
 |2|What should be the mode of instructions to the bot?|Voice and remote control|Objective|
-|3|What should be the cost of the walking bot|Rs2000-3000|Constraint|
+|3|What should be the cost of the walking bot|Rs 2000-3000|Constraint|
 |4|What features can be expected from the walking bot?|attractive,light weight|Constraint|
 |5|What should be the weight of the bot?|It should be light weight and around 600-700gm|Constaint|
 |6|What are different shapes the walking bot can have?|biped and quadruped|Objective|
 |7|What are the different ways the battery of the bot can be charged?|Electrical and solar charging|Objective|
 |8|What is the age category of the users?|people of above 6 years can use this easily |Objective|
-|9|Will there be frequent use of bot for long durations?|Yes |Function|
-|10|How compact do you want the bot should be?|1*1feet so that it should be easy to carry|Constraint|
+|9|Will there be frequent use of bot for long durations ?|Yes |Function|
+|10|How compact do you want the bot should be?|1*1 feet so that it should be easy to carry|Constraint|
 |11|What other features do you need in the walking bot| when the bot is stopped by the obstacles it should turn around |Function|
-|12|What should be the battery backup?|Atleast 4-5 hours|Objective|
+|12|What should be the battery backup?|At least 4-5 hours|Objective|
 |13|Do you enough space to store the bot when it is not in use|It should have folding option to store in place as compact as possible|Function|
 |14|Do you need any kind of indication when the bot is stopped by the obstacles?|Yes,it should indicates by producing some sounds|Function|
 |15|Should there be an option to control the pace of bot or it should be at permanent pace?|There should an option to control the speed|Function|
@@ -28,7 +33,7 @@
 
 **1.1 Identify client's objectives **
 
-|SI.NO|Ojectives|
+|SI.NO|Objectives|
 |---|---|
 |1|The mode of instructions to the bot is by remote and voice control|
 |2|The different shapes which the walking bot can opt is biped and quadruped|
