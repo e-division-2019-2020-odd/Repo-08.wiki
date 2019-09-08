@@ -19,7 +19,6 @@
 ### The kinematic data can be used to construct required information such as velocity ,acceleration ,joint angles, and the sequencing and timing of kinematic events.
 ### Electromyography: It is a method of detecting electrical current when muscles are activated, thus determining which muscles animals use during movement.
 ### Fluroscopy: It is taking real time X-Ray video, for precise kinematics of moving bones. 
-
 ## Robots which are already built from studying the animal and understanding their locomotion:
  ## Spot-Mini: This robot takes its model after dogs. The US company has built many four-legged bots starting with the BigDog in 2005. The first robot was to be a pack-horse which had quadrupedal like animals to travel over rough terrain which would be tough for conventional animals.
 ## CRAM: Cram stands for Compressible robot with articulated mechanisms.This robot is inspired by the cockroach species known for its tenacity and survival ability. Cockroaches can withstand being crushed even by 900 times its own body weight and when compressed they can still crawl and run quickly. Using this Scientists at university of California, Berkeley are building a bot to have similar mechanisms to cockroaches and are planning to use them in disaster rescue operations.
