@@ -9,7 +9,7 @@
 |2|What should be the mode of instructions to the bot?|Voice and remote control|Objective|
 |3|What should be the cost of the walking bot|Rs 2000-3000|Constraint|
 |4|What features can be expected from the walking bot?|attractive,light weight|Constraint|
-|5|What should be the weight of the bot?|It should be light weight and around 600-700gm|Constaint|
+|5|What should be the weight of the bot?|It should be light weight and around 600-700 gram|Constaint|
 |6|What are different shapes the walking bot can have?|biped and quadruped|Objective|
 |7|What are the different ways the battery of the bot can be charged?|Electrical and solar charging|Objective|
 |8|What is the age category of the users?|people of above 6 years can use this easily |Objective|
@@ -44,11 +44,10 @@
 
 
 ###  1.2 Prioritize the identified design objectives
-
-priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC) 
-|Objectives| Obstacles detection and indication |light weight and compact| Easily controllable|
-|---|---|
-|Obstacles detection and
-indication|
-|light weight and compact|
-|Easily controllable|
+priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC) 
+ 
+ |Objectives| Obstacles detection and indication |light weight and compact| Easily controllable|Total|
+ |---|---|---|---|---|
+ |Obstacles detection and indication|
+ |light weight and compact|
+ |Easily controllable|
