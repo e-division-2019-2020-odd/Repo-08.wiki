@@ -16,7 +16,7 @@
 |9|Will there be frequent use of bot for long durations ?|Yes |Function|
 |10|How compact do you want the bot should be?|1*1 feet so that it should be easy to carry|Constraint|
 |11|What other features do you need in the walking bot| when the bot is stopped by the obstacles it should turn around |Function|
-|12|What should be the battery backup?|At least 4-5 hours|Objective|
+|12|What should be the battery backup?|At least 6-7 hours|Objective|
 |13|Do you enough space to store the bot when it is not in use|It should have folding option to store in place as compact as possible|Function|
 |14|Do you need any kind of indication when the bot is stopped by the obstacles?|Yes,it should indicates by producing some sounds|Function|
 |15|Should there be an option to control the pace of bot or it should be at permanent pace?|There should an option to control the speed|Function|
@@ -27,11 +27,11 @@
 
 |Observation and from Lit.Survey|  Requirements  |
 |----|----|
-|Objective| The bot can be controlled by the remote and voice control,battery can be charged through electrical and solar.And people of above 6 years age can easily use the bot and the battery backup should be atleast 4 to 5 hours,the bot should be usable both indoor and outdoor and the the shape of the bot can be biped and quadruped.|
+|Objective| The bot can be controlled by the remote and voice control,battery can be charged through electrical and solar.And people of above 6 years age can easily use the bot and the battery backup should be atleast 6 to 7 hours,the bot should be usable both indoor and outdoor and the the shape of the bot can be biped and quadruped.|
 |Constraints|The bot should be attractive, light weight and cost should not exceed Rs3000 and weight should not exceed 700gms and the size should be as compact as possible.|
 |Function|This walking bot is used for learning and entertainment purpose and we should be able to use it for long durations.And bot should be able to turn around when it is stopped by the obstacles and should produces some sound.And the walking bot should be foldable and the speed of bot should be controlled and there should be inbuilt device to record the walking pattern.|
 
-**1.1 Identify client's objectives **
+### **1.1 Identify client's objectives**
 
 |SI.NO|Objectives|
 |---|---|
@@ -39,5 +39,16 @@
 |2|The different shapes which the walking bot can opt is biped and quadruped|
 |3|The different ways by which the battery of the bot can be recharged is by electrical and solar energy|
 |4|people above 6 years of age can easily use this walking bot|
-|5|The battery backup should be atleast 4-5 hours|
+|5|The battery backup should be atleast 6-7hours|
 |6|The bot should be able use in both indoor and outdoor|
+
+
+###  1.2 Prioritize the identified design objectives
+
+priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC) 
+|Objectives| Obstacles detection and indication |light weight and compact| Easily controllable|
+|---|---|
+|Obstacles detection and
+indication|
+|light weight and compact|
+|Easily controllable|
