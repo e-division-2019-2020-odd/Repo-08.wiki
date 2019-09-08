@@ -46,8 +46,22 @@
 ###  1.2 Prioritize the identified design objectives
 priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC) 
  
- |Objectives| Obstacles detection and indication |light weight and compact| Easily controllable|Total|
- |---|---|---|---|---|
- |Obstacles detection and indication|
- |light weight and compact|
- |Easily controllable|
+ |Objectives| Obstacles detection and indication |light weight and compact| Easily controllable|Foldable|Score|
+ |---|---|---|---|---|---|
+|Obstacles detection and indication|  ****|1|1|1|3|
+|light weight and compact|0|****|1|1|2|
+|Easily controllable|0|0|****|1|1|
+|Foldable|0|0|0|****|0|
+
+
+**Rank the objectives in order of decreasing value of importance and the list is**
+
+1.Obstacles detection and indication.
+
+2.light weight and compact.
+
+3.Easily controllable.
+
+4.Foldable.
+
+Based on the information gathered through interaction with client,initial survey and completing phase 
