@@ -1,11 +1,11 @@
 |SI.NO|Questions such as | Answers|Ojective/Constraints/Functions|
 |----|----|----|----|
-|1|What features can be expected from the walking bot?|attractive,non toxic,light weight|Constraint|
+|1|For what purpose the walking bot be used?|for learning and entertainment purpose|Function|
 |2|What should be the mode of instructions to the bot?|Voice and remote control|Ojective|
 |3|What should be the cost of the walking bot|Rs2000-3000|Constraint|
-|4|For what purpose the walking bot be used?|for learning and entertainment purpose|Function|
+|4|What features can be expected from the walking bot?|attractive,light weight|Constraint|
 |5|What should be the weight of the bot?|It should be light weight and around 600-700gm|Constaint|
-|6|What are different shapes the walking bot can have?|biped and quadruped|Constraint|
+|6|What are different shapes the walking bot can have?|biped and quadruped|Ojective|
 |7|What are the different ways the battery of the bot can be charged?|Electrical and solar charging|Objective|
 |8|What is the age category of the users?|people of above 6 years can use this easily |Objective|
 |9|Will there be frequent use of bot for long durations?|Yes |Function|
@@ -22,6 +22,6 @@
 
 |Observation and from Lit.Survey|  Requirements  |
 |----|----|
-|Objective| The bot can be controlled by the remote and voice control,battery can be charged through electrical and solar.And people of above 6 years age can easily use the bot and the battery backup should be atleast 4 to 5 hours,the bot should be usable both indoor and outdoor|
-|Constraints|
-|Function|
+|Objective| The bot can be controlled by the remote and voice control,battery can be charged through electrical and solar.And people of above 6 years age can easily use the bot and the battery backup should be atleast 4 to 5 hours,the bot should be usable both indoor and outdoor and the the shape of the bot can be biped and quadruped.|
+|Constraints|The bot should be attractive, light weight and cost should not exceed Rs3000 and weight should not exceed 700gms and the size should be as compact as possible.|
+|Function|This walking bot is used for learning and entertainment purpose and we should be able to use it for long durations.And bot should be able to turn around when it is stopped by the obstacles and should produces some sound.And the walking bot should be foldable and the speed of bot should be controlled and there should be inbuilt device to record the walking pattern.|
