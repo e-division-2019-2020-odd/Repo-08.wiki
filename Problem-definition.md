@@ -71,7 +71,7 @@
 
 **Problem definition version1.1**
 
-> _The waking bot should work by the instructions through voice and remote control and the shape bot can have is biped and quadruped.The battery of bot can be recharged through electrical and solar and the people above 6 years can easily use the bot.And the battery backup is of 6-7 hours and can be used in both indoor and outdoor._
+> _"The waking bot should work by the instructions through voice and remote control and the shape bot,it can have is biped and quadruped.The battery of bot can be recharged through electrical and solar and the people above 6 years can easily use the bot.And the battery backup is of 6-7 hours and can be used in both indoor and outdoor"._
 
 
 **1.3 Identify constraints**
@@ -82,7 +82,7 @@
 
 **Problem definition version1.2**
 
-> _The waking bot should work by the instructions through voice and remote control and the shape bot can have is biped and quadruped.The battery of bot can be recharged through electrical and solar and the people above 6 years can easily use the bot.And the battery backup is of 6-7 hours and can be used in both indoor and outdoor.And the cost of the bot should not exceed Rs3000 and it should be attractive,light weight and compact.It's weight should not exceed 700gms and size should not exceed 1*1feet._
+> _"The waking bot should work by the instructions through voice and remote control and the shape bot,it can have is biped and quadruped.The battery of bot can be recharged through electrical and solar and the people above 6 years can easily use the bot.And the battery backup is of 6-7 hours and can be used in both indoor and outdoor.And the cost of the bot should not exceed Rs3000 and it should be attractive,light weight and compact.It's weight should not exceed 700gms and size should not exceed 1*1feet"._
 
 **1.3 Establish functions**
 
@@ -92,3 +92,7 @@
 1. Bot should have a folding option to make it as compact as possible.
 1. There should be an option to control the speed of the walking bot.
 1. And there should be an inbuilt device to record the pattern of different walking pattern/style.
+
+**Problem definition version1.3**
+
+> _"The walking bot should work by the instruction given through voice and remote control and the shape,it can have biped and quadruped.The battery of bot can be recharged through electrical and solar and the people above 6 years can easily use the bot.And the battery backup is of 6-7 hours and can be used in both indoor and outdoor.And the cost of the bot should not exceed Rs3000 and it should be attractive,light weight and compact.It's weight should not exceed 700gms and size should not exceed 1*1feet .This bot is used for learning and entertainment purpose and it should be to work for long duration.It should turn around when is stopped by the obstacles and indicate by producing some sound.And it should be able to fold to make it as compact as possible and there should be speed controlling option and there should be inbuilt device to record the different walking patterns/styles"_
