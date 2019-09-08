@@ -1,17 +1,17 @@
 |SI.NO|Questions such as | Answers|Ojective/Constraints/Functions|
 |----|----|----|----|
 |1|For what purpose the walking bot be used?|for learning and entertainment purpose|Function|
-|2|What should be the mode of instructions to the bot?|Voice and remote control|Ojective|
+|2|What should be the mode of instructions to the bot?|Voice and remote control|Objective|
 |3|What should be the cost of the walking bot|Rs2000-3000|Constraint|
 |4|What features can be expected from the walking bot?|attractive,light weight|Constraint|
 |5|What should be the weight of the bot?|It should be light weight and around 600-700gm|Constaint|
-|6|What are different shapes the walking bot can have?|biped and quadruped|Ojective|
+|6|What are different shapes the walking bot can have?|biped and quadruped|Objective|
 |7|What are the different ways the battery of the bot can be charged?|Electrical and solar charging|Objective|
 |8|What is the age category of the users?|people of above 6 years can use this easily |Objective|
 |9|Will there be frequent use of bot for long durations?|Yes |Function|
 |10|How compact do you want the bot should be?|1*1feet so that it should be easy to carry|Constraint|
 |11|What other features do you need in the walking bot| when the bot is stopped by the obstacles it should turn around |Function|
-|12|What should be the battery backup?|Atleast 4-5 hours|Ojective|
+|12|What should be the battery backup?|Atleast 4-5 hours|Objective|
 |13|Do you enough space to store the bot when it is not in use|It should have folding option to store in place as compact as possible|Function|
 |14|Do you need any kind of indication when the bot is stopped by the obstacles?|Yes,it should indicates by producing some sounds|Function|
 |15|Should there be an option to control the pace of bot or it should be at permanent pace?|There should an option to control the speed|Function|
@@ -25,3 +25,14 @@
 |Objective| The bot can be controlled by the remote and voice control,battery can be charged through electrical and solar.And people of above 6 years age can easily use the bot and the battery backup should be atleast 4 to 5 hours,the bot should be usable both indoor and outdoor and the the shape of the bot can be biped and quadruped.|
 |Constraints|The bot should be attractive, light weight and cost should not exceed Rs3000 and weight should not exceed 700gms and the size should be as compact as possible.|
 |Function|This walking bot is used for learning and entertainment purpose and we should be able to use it for long durations.And bot should be able to turn around when it is stopped by the obstacles and should produces some sound.And the walking bot should be foldable and the speed of bot should be controlled and there should be inbuilt device to record the walking pattern.|
+
+**1.1 Identify client's objectives **
+
+|SI.NO|Ojectives|
+|---|---|
+|1|The mode of instructions to the bot is by remote and voice control|
+|2|The different shapes which the walking bot can opt is biped and quadruped|
+|3|The different ways by which the battery of the bot can be recharged is by electrical and solar energy|
+|4|people above 6 years of age can easily use this walking bot|
+|5|The battery backup should be atleast 4-5 hours|
+|6|The bot should be able use in both indoor and outdoor|
