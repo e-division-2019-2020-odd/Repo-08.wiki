@@ -1,12 +1,12 @@
 |SI.NO|Questions such as | Answers|Ojective/Constraints/Functions|
 |----|----|----|----|
-|1|what features can be expected from the walking bot?|attractive,non toxic,light weight|Constraint|
+|1|What features can be expected from the walking bot?|attractive,non toxic,light weight|Constraint|
 |2|What should be the mode of instructions to the bot?|Voice and remote control|Ojective|
-|3|what should be the cost of the walking bot|Rs2000-3000|Constraint|
+|3|What should be the cost of the walking bot|Rs2000-3000|Constraint|
 |4|For what purpose the walking bot be used?|for learning and entertainment purpose|Function|
 |5|What should be the weight of the bot?|It should be light weight and around 600-700gm|Constaint|
 |6|What are different shapes the walking bot can have?|biped and quadruped|Constraint|
-|7|what are the different ways the battery of the bot can be charged?|Electric and solar charging|Objective|
+|7|What are the different ways the battery of the bot can be charged?|Electrical and solar charging|Objective|
 |8|What is the age category of the users?|people of above 6 years can use this easily |Objective|
 |9|Will there be frequent use of bot for long durations?|Yes |Function|
 |10|How compact do you want the bot should be?|1*1feet so that it should be easy to carry|Constraint|
@@ -15,5 +15,13 @@
 |13|Do you enough space to store the bot when it is not in use|It should have folding option to store in place as compact as possible|Function|
 |14|Do you need any kind of indication when the bot is stopped by the obstacles?|Yes,it should indicates by producing some sounds|Function|
 |15|Should there be an option to control the pace of bot or it should be at permanent pace?|There should an option to control the speed|Function|
-|16|where do you want to use the walking bot?|It should usable in both indoor and outdoor|Objective|
+|16|Where do you want to use the walking bot?|It should usable in both indoor and outdoor|Objective|
 |17|Should there be inbuilt device to record the walking patterns for future refernce?|yes all the walking style/pattern should be inbuilt|Function|
+
+**Obtain the information through basic survey and customer interaction and arrive at requirements**
+
+|Observation and from Lit.Survey|  Requirements  |
+|----|----|
+|Objective| The bot can be controlled by the remote and voice control,battery can be charged through electrical and solar.And people of above 6 years age can easily use the bot and the battery backup should be atleast 4 to 5 hours,the bot should be usable both indoor and outdoor|
+|Constraints|
+|Function|
