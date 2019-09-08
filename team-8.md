@@ -1,4 +1,4 @@
- #  HARDWARE USED FOR THE PROJECT:
+# * GATHERING PERTINENT INFORMATION 
  
  |COMPONENTS/PARTS IDENTIFIED|mechanism/working principle identified|Links|
  |---|---|---|
