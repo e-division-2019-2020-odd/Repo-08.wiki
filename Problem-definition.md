@@ -14,15 +14,13 @@
 |6|How many legs should the walking bot have?|quadruped or hexaped|Objective|
 |7| How can be the battery of the bot can be charged?|Electrical|Objective|
 |8|What is the age category of the users?|people of above 6 years can use this easily |Objective|
-|9|Will there be frequent use of bot for long durations ?|The bot will be used for long duration frequently |Function|
+|9|Will there be frequent use of bot for long durations ?If so what should be the battery backup?|The bot will be used for long duration frequently. It should have a battery backup for 6-7 hours|Function|
 |10|How compact do you want the bot should be?|1*1 feet so that it can be stored easily|Constraint|
-|11|What other features do you need in the walking bot?| when the bot is stopped by the obstacles it should turn around |Function|
-|12|What should be the battery backup?|At least 6-7 hours|Objective|
-|13|When the bot is not in use how should it be stored?|It should have folding option to store in place as compact as possible|Function|
-|14|Do you need any kind of indication when the bot is stopped by the obstacles?|Yes,it should indicates by producing some sounds|Function|
-|15|Should there be an option to control the pace of bot or it should be at permanent pace?|There should an option to control the speed|Function|
-|16|Where do you want to use the walking bot?|It should usable in both indoor and outdoor|Objective|
-|17|Should there be inbuilt device to record the walking patterns for future reference?|yes all the walking style/pattern should be inbuilt|Function|
+|11|What other features do you need in the walking bot?| when the bot is stopped by the obstacles it should be able to change its direction|Function|
+|12|Do you need any kind of indication when the bot is stopped by the obstacles?|Yes,it should indicates by producing some sounds|Function|
+|13|Should there be an option to control the pace of bot or it should be at permanent pace?|There should an option to control the speed|Function|
+|14|Where do you want to use the walking bot?|It should usable in both indoor and outdoor|Objective|
+|15|Should there be inbuilt device to record the walking patterns for future reference?|yes all the walking style/pattern should be inbuilt|Function|
 
 **Obtain the information through basic survey and customer interaction and arrive at requirements**
 
