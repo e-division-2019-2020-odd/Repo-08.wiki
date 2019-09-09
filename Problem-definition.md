@@ -7,7 +7,7 @@
 
 |SI.NO|Questions such as | Answers|Objective/Constraints/Functions|
 |----|----|----|----|
-|1|For what purpose the walking bot be used?|for learning and entertainment purpose|Function|
+|1|For what purpose the walking bot is used?|for learning and entertainment purpose|Function|
 |2|What should be the mode of instructions to the bot?|Voice and remote control|Objective|
 |3|What should be the cost of the walking bot?|Rs 5000-7000|Constraint|
 |4|What features can be expected from the walking bot?|light weight,compact|Constraint|
