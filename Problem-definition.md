@@ -40,7 +40,7 @@
 |SI.NO|Objectives|
 |---|---|
 |1|The mode of instructions to the bot is by remote and voice control|
-|2|The walking bot should be biped and quadruped|
+|2|The walking bot should be biped or quadruped|
 |3|The battery can be charged through electrical power supply|
 |4|people above 6 years of age can easily use this walking bot|
 |5|The battery backup should be atleast 6-7hours|
