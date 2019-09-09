@@ -29,7 +29,7 @@
 |Observation and from Lit.Survey|  Requirements  |
 |----|----|
 |Objective| The bot can be controlled by the remote ,battery can be charged through electrical power supply.And people of above 6 years age can easily use the bot and the battery backup should be atleast 6 to 7 hours,the bot should be usable both indoor and outdoor and the the legs of the bot can be quadruped or hexaped.|
-|Constraints|The bot should be attractive, light weight and cost should not exceed Rs3000 and weight should not exceed 700gms and the size should be as compact as possible.|
+|Constraints|The cost of the bot should not exceed Rs7000 and weight should not exceed 1000gms and the size should be as compact as possible.|
 |Function|This walking bot is used for learning and entertainment purpose and we should be able to use it for long durations.And bot should be able to turn around when it is stopped by the obstacles and should produces some sound.And the walking bot should be foldable and the speed of bot should be controlled and there should be inbuilt device to record the walking pattern.|
 
 ***
@@ -49,10 +49,10 @@
 ###  1.2 Prioritize the identified design objectives
 **priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC) **
  
- |Objectives| Obstacles detection and indication |light weight and compact| Easily controllable|Foldable|Score|
+ |Objectives| Obstacles detection and indication |compact| Easily controllable|Foldable|Score|
  |---|---|---|---|---|---|
 |Obstacles detection and indication|  ****|1|1|1|3|
-|light weight and compact|0|****|1|1|2|
+|compact|0|****|1|1|2|
 |Easily controllable|0|0|****|1|1|
 |Foldable|0|0|0|****|0|
 
@@ -60,7 +60,7 @@
 **Rank the objectives in order of decreasing value of importance and the list is**
 
 1. Obstacles detection and indication.
-1. light weight and compact.
+1. compact.
 1. Easily controllable.
 1. Foldable.
 
@@ -75,7 +75,7 @@
 
 **1.3 Identify constraints**
 1. The cost of the walking bot should not exceed Rs 7000.
-1. The bot should be attractive,light weight and as compact as possible.
+1. The bot should as compact as possible.
 1. The weight of the bot should not exceed 1000gms.
 1. And the size should not exceed 1*1 feet.
 
@@ -94,4 +94,4 @@
 
 **Problem definition version1.3**
 
-> _"The walking bot should work by the instruction given through remote control and the shape,it should be quadruped or hexaped.The battery of bot can be recharged through electrical and the people above 6 years can easily use the bot.And the battery backup is of 6-7 hours and can be used in both indoor and outdoor.And the cost of the bot should not exceed Rs7000 and it should be attractive,light weight and compact.It's weight should not exceed 1000gms and size should not exceed 1*1feet .This bot is used for learning and entertainment purpose and it should be to work for long duration.It should turn around when is stopped by the obstacles and indicate by producing some sound.And it should be able to fold to make it as compact as possible and there should be speed controlling option and there should be inbuilt device to record the different walking patterns/styles"_
+> _"The walking bot should work by the instruction given through remote control and the shape,it should be quadruped or hexaped.The battery of bot can be recharged through electrical and the people above 6 years can easily use the bot.And the battery backup is of 6-7 hours and can be used in both indoor and outdoor.And the cost of the bot should not exceed Rs7000 and it should be compact.It's weight should not exceed 1000gms and size should not exceed 1*1feet .This bot is used for learning and entertainment purpose and it should be to work for long duration.It should turn around when is stopped by the obstacles and indicate by producing some sound.And it should be able to fold to make it as compact as possible and there should be speed controlling option and there should be inbuilt device to record the different walking patterns/styles"_
