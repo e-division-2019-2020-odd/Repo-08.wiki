@@ -29,7 +29,7 @@
 
 |Observation and from Lit.Survey|  Requirements  |
 |----|----|
-|Objective| The bot can be controlled by the remote and voice control,battery can be charged through electrical.And people of above 6 years age can easily use the bot and the battery backup should be atleast 6 to 7 hours,the bot should be usable both indoor and outdoor and the the legs of the bot can be biped and quadruped.|
+|Objective| The bot can be controlled by the remote and voice control,battery can be charged through electrical.And people of above 6 years age can easily use the bot and the battery backup should be atleast 6 to 7 hours,the bot should be usable both indoor and outdoor and the the legs of the bot can be biped or quadruped.|
 |Constraints|The bot should be attractive, light weight and cost should not exceed Rs3000 and weight should not exceed 700gms and the size should be as compact as possible.|
 |Function|This walking bot is used for learning and entertainment purpose and we should be able to use it for long durations.And bot should be able to turn around when it is stopped by the obstacles and should produces some sound.And the walking bot should be foldable and the speed of bot should be controlled and there should be inbuilt device to record the walking pattern.|
 
