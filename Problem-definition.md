@@ -14,7 +14,7 @@
 |6|How many legs should the walking bot have?|quadruped or hexaped|Objective|
 |7| How can be the battery of the bot can be charged?|Electrical|Objective|
 |8|What is the age category of the users?|people of above 6 years can use this easily |Objective|
-|9|Will there be frequent use of bot for long durations ?If so what should be the battery backup?|The bot will be used for long duration frequently. It should have a battery backup for 6-7 hours|Function|
+|9|Will there be frequent use of bot for long durations ?If so what should be the battery backup?|The bot will be used for long duration frequently. It should have a battery backup for 6-7 hours|Objective|
 |10|How compact do you want the bot should be?|1*1 feet so that it can be stored easily|Constraint|
 |11|What other features do you need in the walking bot?| when the bot is stopped by the obstacles it should be able to change its direction|Function|
 |12|Do you need any kind of indication when the bot is stopped by the obstacles?|Yes,it should indicates by producing some sounds|Function|
@@ -27,8 +27,8 @@
 |Observation and from Lit.Survey|  Requirements  |
 |----|----|
 |Objective| The bot can be controlled by the remote ,battery can be charged through electrical power supply.And people of above 6 years age can easily use the bot.It should be compact,easy to carry and the battery backup should be at least 6 to 7 hours,the bot should be usable both indoor and outdoor and the the legs of the bot can be quadruped or hexaped.|
-|Constraints|The cost of the bot should not exceed Rs.7000 and weight should not exceed 1000 grams and the size should be as compact as possible.|
-|Function|This walking bot is used for learning and entertainment purpose and we should be able to use it for long durations. And bot should be able to turn around when it is stopped by the obstacles and should produces some sound.And the walking bot should be foldable and the speed of bot should be controlled and there should be inbuilt device to record the walking pattern.|
+|Constraints|The cost of the bot should not exceed Rs.7000 and weight should not exceed 1000 grams.|
+|Function|This walking bot is used for learning and entertainment purpose and we should be able to use it for long durations. And bot should be able to change its direction when it is stopped by the obstacles and should produces some sound. And the speed of bot should be controlled and there should be inbuilt device to record the walking pattern.|
 
 ***
 
@@ -48,20 +48,21 @@
 ###  1.2 Prioritize the identified design objectives
 **priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC) **
  
- |Objectives| Obstacles detection and indication |compact&easy to carry| Easily controllable|Foldable|Score|
+ |Objectives| Obstacles detection and indication |compact&easy to carry| Easily controllable|Good battery backup|Score|
  |---|---|---|---|---|---|
 |Obstacles detection and indication|  ****|1|1|1|3|
-|compact&easy to carry|0|****|1|1|2|
-|Easily controllable|0|0|****|1|1|
-|Foldable|0|0|0|****|0|
+|compact&easy to carry|0|****|1|0|1|
+|Easily controllable|0|0|****|0|0|
+|Good battery backup|0|1|1|****|2|
 
 
 **Rank the objectives in order of decreasing value of importance and the list is**
 
 1. Obstacles detection and indication.
+1. Good battery backup
 1. compact& easy to carry.
 1. Easily controllable.
-1. Foldable.
+ 
 
 ***
 
