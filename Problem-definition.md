@@ -9,7 +9,7 @@
 |1|For what purpose the walking bot is used?|for learning and entertainment purpose|Function|
 |2|What should be the mode of instructions to the bot?|remote control|Objective|
 |3|What should be the cost of the walking bot?|Rs 5000-7000|Constraint|
-|4|What features can be expected from the walking bot?|light weight,compact|Constraint|
+|4|What are the characteristics of the walking bot?|compact|Constraint|
 |5|What should be the weight of the bot?|It should be light weight and around 700-1000 gram|Constaint|
 |6|How many legs should the walking bot have?|quadruped or hexaped|Objective|
 |7| How can be the battery of the bot can be charged?|Electrical|Objective|
