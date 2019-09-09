@@ -12,7 +12,7 @@
 |3|What should be the cost of the walking bot?|Rs 5000-7000|Constraint|
 |4|What features can be expected from the walking bot?|light weight,compact|Constraint|
 |5|What should be the weight of the bot?|It should be light weight and around 700-1000 gram|Constaint|
-|6|How many legs should the walking bot have?|biped or quadruped or hexaped|Objective|
+|6|How many legs should the walking bot have?|quadruped or hexaped|Objective|
 |7| How can be the battery of the bot can be charged?|Electrical|Objective|
 |8|What is the age category of the users?|people of above 6 years can use this easily |Objective|
 |9|Will there be frequent use of bot for long durations ?|Yes |Function|
@@ -29,7 +29,7 @@
 
 |Observation and from Lit.Survey|  Requirements  |
 |----|----|
-|Objective| The bot can be controlled by the remote ,battery can be charged through electrical.And people of above 6 years age can easily use the bot and the battery backup should be atleast 6 to 7 hours,the bot should be usable both indoor and outdoor and the the legs of the bot can be biped or quadruped.|
+|Objective| The bot can be controlled by the remote ,battery can be charged through electrical power supply.And people of above 6 years age can easily use the bot and the battery backup should be atleast 6 to 7 hours,the bot should be usable both indoor and outdoor and the the legs of the bot can be quadruped or hexaped.|
 |Constraints|The bot should be attractive, light weight and cost should not exceed Rs3000 and weight should not exceed 700gms and the size should be as compact as possible.|
 |Function|This walking bot is used for learning and entertainment purpose and we should be able to use it for long durations.And bot should be able to turn around when it is stopped by the obstacles and should produces some sound.And the walking bot should be foldable and the speed of bot should be controlled and there should be inbuilt device to record the walking pattern.|
 
@@ -40,7 +40,7 @@
 |SI.NO|Objectives|
 |---|---|
 |1|The mode of instructions to the bot is by remote control|
-|2|The walking bot should be biped or quadruped|
+|2|The walking bot should be hexaped or quadruped|
 |3|The battery can be charged through electrical power supply|
 |4|people above 6 years of age can easily use this walking bot|
 |5|The battery backup should be atleast 6-7hours|
@@ -71,7 +71,7 @@
 
 **Problem definition version1.1**
 
-> _"The waking bot should be controlled by  instructions through remote control and it should be biped or quadruped or hexaped .The battery of bot can be charged through electrical and the people above 6 years can easily use the bot.And the battery backup is of 6-7 hours and it can be used both indoor and outdoor environments"._
+> _"The waking bot should be controlled by  instructions through remote control and it should be quadruped or hexaped .The battery of bot can be charged through electrical and the people above 6 years can easily use the bot.And the battery backup is of 6-7 hours and it can be used both indoor and outdoor environments"._
 
 
 **1.3 Identify constraints**
@@ -82,7 +82,7 @@
 
 **Problem definition version1.2**
 
-> _"The waking bot should work by the instructions through remote control and the shape bot,it should be biped or quadruped.The battery of bot can be recharged through electrical and the people above 6 years can easily use the bot.The battery backup is of 6-7 hours and can be used in both indoors and outdoors.And the cost of the bot should not exceed Rs7000 and it should be light weight and compact.It's weight should not exceed 1000gms and size should not exceed 1*1feet"._
+> _"The waking bot should work by the instructions through remote control and the shape bot,it should be hexaped or quadruped.The battery of bot can be recharged through electrical and the people above 6 years can easily use the bot.The battery backup is of 6-7 hours and can be used in both indoors and outdoors.And the cost of the bot should not exceed Rs7000 and it should be light weight and compact.It's weight should not exceed 1000gms and size should not exceed 1*1feet"._
 
 **1.3 Establish functions**
 
@@ -95,4 +95,4 @@
 
 **Problem definition version1.3**
 
-> _"The walking bot should work by the instruction given through remote control and the shape,it should be biped or quadruped or hexaped.The battery of bot can be recharged through electrical and the people above 6 years can easily use the bot.And the battery backup is of 6-7 hours and can be used in both indoor and outdoor.And the cost of the bot should not exceed Rs7000 and it should be attractive,light weight and compact.It's weight should not exceed 1000gms and size should not exceed 1*1feet .This bot is used for learning and entertainment purpose and it should be to work for long duration.It should turn around when is stopped by the obstacles and indicate by producing some sound.And it should be able to fold to make it as compact as possible and there should be speed controlling option and there should be inbuilt device to record the different walking patterns/styles"_
+> _"The walking bot should work by the instruction given through remote control and the shape,it should be quadruped or hexaped.The battery of bot can be recharged through electrical and the people above 6 years can easily use the bot.And the battery backup is of 6-7 hours and can be used in both indoor and outdoor.And the cost of the bot should not exceed Rs7000 and it should be attractive,light weight and compact.It's weight should not exceed 1000gms and size should not exceed 1*1feet .This bot is used for learning and entertainment purpose and it should be to work for long duration.It should turn around when is stopped by the obstacles and indicate by producing some sound.And it should be able to fold to make it as compact as possible and there should be speed controlling option and there should be inbuilt device to record the different walking patterns/styles"_
