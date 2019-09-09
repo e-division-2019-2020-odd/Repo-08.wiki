@@ -14,7 +14,8 @@
 ### •	Internet
 
  ## Existing solutions and aids for Studying animal walking:
-### Treadmills: These are used to allow animals to walk or run but remain stationary with respect to external observers
+### Treadmills: These are used to allow animals to walk or run but remain stationary with respect to external observer.
+![](https://www.google.com/imgres?imgurl=http%3A%2F%2Fwww.dogdayeveryday.com%2FFFL01_515H2%2520copy.jpg&imgrefurl=http%3A%2F%2Fwww.dogdayeveryday.com%2F_blog%2FBlog%2Fpost%2Fdog-treadmills-four-reasons-why-awesome%2F&docid=qyeMsG_vnc7UtM&tbnid=mPZCFRN4kERY3M%3A&vet=10ahUKEwj1u8SA1MLkAhWUT30KHWqTBw4QMwiTASgdMB0..i&w=1000&h=668&bih=625&biw=1366&q=animal%20treadmill&ved=0ahUKEwj1u8SA1MLkAhWUT30KHWqTBw4QMwiTASgdMB0&iact=mrc&uact=8)
 ### Kinematics: It is the study of the motion of an entire animal of certain parts of its body. It is accomplished by placing visual markers at certain anatomical locations and recording video.
 ### The kinematic data can be used to construct required information such as velocity ,acceleration ,joint angles, and the sequencing and timing of kinematic events.
 ### Electromyography: It is a method of detecting electrical current when muscles are activated, thus determining which muscles animals use during movement.
