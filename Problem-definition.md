@@ -6,12 +6,12 @@
 
 |SI.NO|Questions such as | Answers|Objective/Constraints/Functions|
 |----|----|----|----|
-|1|For what purpose the walking bot is used?|for learning and entertainment purpose|Function|
+|1|For what purpose the walking bot is used?|for learning and entertainment purpose|Objective|
 |2|What should be the mode of instructions to the bot?|remote control|Objective|
 |3|What should be the cost of the walking bot?|Rs 5000-7000|Constraint|
-|4|What are the characteristics of the walking bot?|compact and easy to carry|Objective|
+|4|What are the characteristics of the walking bot?|compact and easy to carry|Objective| 
 |5|What should be the weight of the bot?|It should be light weight and around 700-1000 gram|Constraint|
-|6|How many legs should the walking bot have?|quadruped|Objective|
+|6|How many legs should the walking bot have?|quadruped|constraint|
 |7| How can be the battery of the bot can be charged?|Electrical|Objective|
 |8|What is the age category of the users?|people of above 6 years can use this easily |Objective|
 |9|Will there be frequent use of bot for long duration?If so what should be the battery backup?|The bot will be used for long duration frequently. It should have a battery backup for 6-7 hours|Objective|
