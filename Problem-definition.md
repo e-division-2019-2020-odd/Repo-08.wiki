@@ -85,10 +85,8 @@
 
 **1.3 Establish functions**
 
-1. Walking bot is used for learning and entertainment purpose.
 1. It should be able to be used for long duration.
 1. Bot should be able to turn around when it is stopped by the obstacles and should indicate by producing some sound.
-1. Bot should have a folding option to make it as compact as possible.
 1. There should be an option to control the speed of the walking bot.
 1. And there should be an inbuilt device to record the pattern of different walking pattern/style.
 
