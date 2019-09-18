@@ -17,6 +17,6 @@
 4: There should be an inbuilt device to record the pattern of walking styles/patterns.
 
 ## Functional Tree:
-
+![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/Functional%20tree.PNG?raw=true)
 
 
