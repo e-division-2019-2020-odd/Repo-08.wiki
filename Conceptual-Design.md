@@ -8,5 +8,6 @@
 |Instruction from remote control(mobile app)|Movement according to instruction|
 
 ## Black box representation:
+![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/black%20bos%20system.PNG?raw=true)
 
 
