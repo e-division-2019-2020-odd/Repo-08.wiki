@@ -10,4 +10,13 @@
 ## Black box representation:
 ![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/black%20bos%20system.PNG?raw=true)
 
+## Establish Functions of the Walking bot:
+1: It should be use for long duration.
+2: It should be able to change direction when it is stopped by obstacles and should indicate by producing some sounds.
+3: There should be an option to control the speed of the bot.
+4: There should be an inbuilt device to record the pattern of walking styles/patterns.
+
+## Functional Tree:
+
+
 
