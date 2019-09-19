@@ -19,12 +19,20 @@
 ## Functional Tree:
 ![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/Functional%20tree.PNG?raw=true)
 
-## Glass box
+## Glass box:
+![]( https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/glass%20box.PNG?raw=true)
 
+## Sub-System Classification:
+![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/sub-system%20clustering.PNG?raw=true)
 
-## Sub-System Classification
+## Morphological chart:
+![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/morphological%20chart.PNG?raw=true)
 
-## Morphological chart
+Designs:
+![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/Shreyash.jpeg?raw=true)
+![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/Scan.jpg?raw=true)
+![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/Aakash.jpeg?raw=true)
+![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/lavanya.jpeg?raw=true)
 
 
 
