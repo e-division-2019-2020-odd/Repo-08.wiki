@@ -62,6 +62,8 @@ In order to maintain locomotion the center of gravity of the walker must be supp
 
 Quadrupedal or four-legged robots exhibit quadrupedal motion. They benefit from increased stability over bipedal robots, especially during movement. At slow speeds, a quadrupedal robot may move only one leg at a time, ensuring a stable tripod. Four-legged robots also benefit from a lower center of gravity than two-legged systems.
 
+### SUB SYSTEM 1: DETECTION AND INDICATION OF OBSTACLES 
+
 
 
 
