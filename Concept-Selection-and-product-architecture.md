@@ -55,6 +55,13 @@ Assign Weightage for the stated objectives:
 ||Compact and easy to carry|||
 ||Easily controllable|||
 ||Cost|||
+### INTERACTION DETAILS
+Designed for locomotion on rough terrain and require control of leg actuators to maintain balance, sensors to determine foot placement and planning algorithms to determine the direction and speed of movement. The periodic contact of the legs of the robot with the ground is called the gait of the walker.
+
+In order to maintain locomotion the center of gravity of the walker must be supported either statically or dynamically. Static support is provided by ensuring the center of gravity is within the support pattern formed by legs in contact with the ground. Dynamic support is provided by keeping the trajectory of the center of gravity located so that it can be repositioned by forces from one or more of its legs.
+
+Quadrupedal or four-legged robots exhibit quadrupedal motion. They benefit from increased stability over bipedal robots, especially during movement. At slow speeds, a quadrupedal robot may move only one leg at a time, ensuring a stable tripod. Four-legged robots also benefit from a lower center of gravity than two-legged systems.
+
 
 
 
