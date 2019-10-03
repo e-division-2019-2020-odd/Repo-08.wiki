@@ -22,39 +22,39 @@ Assign Weightage for the stated objectives:
 
 |Objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |---|---|---|---|---|
-|Usage on different kinds of terrain(Stability)|||Datum||
-|Good battery backup|||Datum||
-|Compact and easy to carry|||Datum||
-|Easily Controllable|||Datum||
-|Cost|||Datum||
-|+Score|||0||
-|-Score|||0||
+|Usage on different kinds of terrain(Stability)|++|+|Datum|+|
+|Good battery backup|+|+|Datum|0|
+|Compact and easy to carry|+|0|Datum|--|
+|Easily Controllable|-|+|Datum|0|
+|Cost|0|-|Datum|-|
+|+Score|36|25|0|10|
+|-Score|6|4|0|18|
 |Total|||0||
 ### The Best concept selected is Design Idea 1.
 
 ## Justification of PUGH Chart
 |Design Idea No.|Objective|Score given|Justification|
 |---|---|---|---|
-|1|Usage on different kinds of terrain|||
-||Good battery backup||||
-||Compact and easy to carry|||
-||Easily controllable|||
-||Cost|||
-|2|Usage on different kinds of terrain|||
-||Good battery backup||||
-||Compact and easy to carry|||
-||Easily controllable|||
-||Cost|||
+|1|Usage on different kinds of terrain|++|The design of the limbs of the bot is such that it can traverse any terrain|
+||Good battery backup|+|The battery of the bot is a high power supplying Li-Poly battery|
+||Compact and easy to carry|+|The bot has less weight due to mechanical design and it can be easily carried|
+||Easily controllable|+|The instructions to the bot are given using bluetooth module and is made to work by using switch|
+||Cost|0|The bot can be built using normal materials and is cost effective|
+|2|Usage on different kinds of terrain|+|The bot can move on different terrains easily however it is less effective compared to the previous design|
+||Good battery backup|+|The power supply to the bot is a 9V battery that gives high power supply|
+||Compact and easy to carry|0|The bot has high centre weight and its legs are inclined thus it is not easy to carry|
+||Easily controllable|+|There is a bluetooth module inside the bot which acts on the instructions recieved from the remote control|
+||Cost|-|The components of the bot are costlier compared to the other design|
 |3|Usage on different kinds of terrain|0|Datum|
 ||Good battery backup|0|Datum|
 ||Compact and easy to carry|0|Datum|
 ||Easily controllable|0|Datum|
 ||Cost|0|Datum|
-|4|Usage on different kinds of terrain|||
-||Good battery backup|||
-||Compact and easy to carry|||
-||Easily controllable|||
-||Cost|||
+|4|Usage on different kinds of terrain|+|The bots flat round limbs make it easy to walk on different terrains|
+||Good battery backup|0|The battery backup of the design is of normal efficiency|
+||Compact and easy to carry|--|The bot is relatively less compact and easier to carry|
+||Easily controllable|0|The method to control the bot is by switch|
+||Cost|-|The bot is pretty costly compared to the other design ideas|
 ### INTERACTION DETAILS
 Designed for locomotion on rough terrain and require control of leg actuators to maintain balance, sensors to determine foot placement and planning algorithms to determine the direction and speed of movement. The periodic contact of the legs of the robot with the ground is called the gait of the walker.
 
