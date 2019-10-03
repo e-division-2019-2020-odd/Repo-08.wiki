@@ -55,6 +55,11 @@ Assign Weightage for the stated objectives:
 ||Compact and easy to carry|--|The bot is relatively less compact and easier to carry|
 ||Easily controllable|0|The method to control the bot is by switch|
 ||Cost|-|The bot is pretty costly compared to the other design ideas|
+
+Clustering of sub-systems:
+![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/Sub-systems.png?raw=true)
+![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/sub-system.png?raw=true)
+
 ### INTERACTION DETAILS
 Designed for locomotion on rough terrain and require control of leg actuators to maintain balance, sensors to determine foot placement and planning algorithms to determine the direction and speed of movement. The periodic contact of the legs of the robot with the ground is called the gait of the walker.
 
