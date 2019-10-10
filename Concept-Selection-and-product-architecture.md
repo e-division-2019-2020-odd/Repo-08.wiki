@@ -77,21 +77,21 @@ In order to maintain locomotion the center of gravity of the walker must be supp
 Quadrupedal or four-legged robots exhibit quadrupedal motion. They benefit from increased stability over bipedal robots, especially during movement. At slow speeds, a quadrupedal robot may move only one leg at a time, ensuring a stable tripod. Four-legged robots also benefit from a lower center of gravity than two-legged systems.
 
 ### SUB SYSTEM 1: DETECTION AND INDICATION OF OBSTACLES 
-|types|sub system 2|sub system 3|
+|types|Variation of Speed|Recording of walking patterns|
 |---|---|---|
 |Energy interaction|0|0|
 |Data interaction|0|1|
 |material interaction|0|0|
 |spatial interaction|0|1|
 ### SUB SYSTEM 2:VARIATION OF SPEED
-|TYPES|SUB SYSTEM 1|SUB SYSTEM 3|
+|TYPES|Detection and indication of obstacles|Recording of walking patterns|
 |---|---|---|
 |Energy interaction|0|0|
 |Data interaction|0|1|
 |material interaction|0|0|
 |spatial interaction|0|1|
 ### SUB SYSTEM 3:Recording of walking patterns
-|TYPES|SUB SYSTEM 1|SUB SYSTEM 2|
+|TYPES|Detection and indication of obstacles|Variation of speed|
 |---|---|---|
 |Energy interaction|0|0|
 |Data interaction|1|1|
