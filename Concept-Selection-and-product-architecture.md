@@ -1,8 +1,8 @@
 ## Problem Definition:
 > The walking bot should work by the instruction given through remote control and the shape,it should be quadruped.The battery of bot can be recharged through electrical and the people above 6 years can easily use the bot.And the battery backup is of 6-7 hours and can be used in both indoor and outdoor.And the cost of the bot should not exceed Rs.7000 and it should be compact.It's weight should not exceed 1000 grams and size should not exceed 1*1 feet .This bot is used for learning and entertainment purpose and it should be to work for long duration.It should turn around when is stopped by the obstacles and indicate by producing some sound.And it should be able to fold to make it as compact as possible and there should be speed controlling option and there should be inbuilt device to record the different walking patterns/styles
 
-![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/Shreyash.jpeg?raw=true)
 ![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/Scan.jpg?raw=true)
+![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/Shreyash.jpeg?raw=true)
 ![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/Aakash.jpeg?raw=true)
 ![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/lavanya.jpeg?raw=true)
 Design 1:
