@@ -1,1 +1,1 @@
-dffd
+![](https://www.allaboutcircuits.com/uploads/articles/servo-arduino-potentiometer_1.jpg)
