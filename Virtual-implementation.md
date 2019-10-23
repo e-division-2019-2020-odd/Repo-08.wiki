@@ -27,3 +27,6 @@ Sub-system:
 ###  ROLL.NO;503
 ###  SUBSYSTEM;EYES OF SYSTEM
 
+flowchart:
+![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/snipi.PNG?raw=true)
+
