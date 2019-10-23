@@ -6,7 +6,6 @@
 
 **Flow chart of leg movement**
 ***
-![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/Flow%20chart.png?raw=true)
 
 ### Name:P. Shri Aakash
 ### Roll.NO:535
