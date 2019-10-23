@@ -1,6 +1,6 @@
-Name:Rohan.G
-Roll No:520
-Sub-system:
+### Name:Rohan.G
+### Roll No:520
+### Sub-system:
 **Circuit diagram of leg movement**
 
 ***
