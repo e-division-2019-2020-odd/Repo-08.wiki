@@ -11,3 +11,12 @@
 ### Name:P. Shri Aakash
 ### Roll.NO:535
 ### Sub-System:Body of the bot(Control and processor unit)
+
+### Circuit diagram:
+![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/Servo_Bluetooth_modified.png?raw=true)
+
+### Flowchart:
+![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/flowchart.PNG?raw=true)
+
+### Bill of materials:
+![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/bill%20of%20materials.PNG?raw=true)
