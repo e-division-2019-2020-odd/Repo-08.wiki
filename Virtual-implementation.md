@@ -38,3 +38,6 @@ flowchart:
 ![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/snipi.PNG?raw=true)
 ![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/XYZ.PNG?raw=true)
 ![](https://github.com/e-division-2019-2020-odd/Repo-08/blob/master/circuit%20diagram.png?raw=true)
+
+### 3D-Parts
+
